@@ -1,0 +1,4 @@
+openapi-python-client==0.30.0
+tuspy==1.1.0
+requests==2.34.2
+certifi==2026.10.23
